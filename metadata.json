@@ -1,0 +1,5 @@
+{
+  "name": "CodeVerter",
+  "description": "A professional code translation tool that converts code between 25+ programming languages using Gemini AI.",
+  "requestFramePermissions": []
+}
